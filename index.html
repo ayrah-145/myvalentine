@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hey Jana ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet"> 
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  overflow-x:hidden;
+  background: linear-gradient(135deg,#ff9ccf,#ffc1e3,#ffe5f0);
+}
+
+/* ================= HERO SECTION ================= */
+#hero{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* PARTICLE CANVAS */
+#canvas{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+}
+
+/* ================= BOXES ================= */
+section{
+  padding:60px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  text-align:center;
+}
+
+.box{
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(12px);
+  padding:30px 20px;
+  border-radius:25px;
+  max-width:95%;
+  margin:20px 0;
+  color: #fa066c;
+}
+
+/* ================= SLIDER ================= */
+.slider{
+  width:95%;       /* almost full screen on mobile */
+  max-width:500px; /* prevent too wide on large screens */
+  height:auto;     
+  margin:20px auto;
+  overflow:hidden;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.25);
+}
+
+.slides{
+  display:flex;
+  width: calc(100% * 4);
+  animation: slide 12s linear infinite;
+}
+
+.slides img{
+  width: calc(100% / 4);
+  height:auto;
+  max-height:400px;
+  object-fit:cover;
+}
+
+@keyframes slide{
+  0%{ transform: translateX(0); }
+  100%{ transform: translateX(-75%); }
+}
+
+/* ================= FAQ / FOUR TOPICS ================= */
+.faq{
+  max-width:95%;
+  color: #fa066c;
+  margin-top:15px;
+}
+
+.faq-item{
+  background:rgba(255,255,255,0.25);
+  padding:15px 15px;
+  border-radius:18px;
+  margin-bottom:10px;
+  cursor:pointer;
+  color: #fa066c;
+}
+.faq-item p{
+  display:none;
+  margin-top:8px;
+}
+.why {color: #ff2f66b2;}
+
+/* ================= VALENTINE ================= */
+.buttons{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  font-size:0.95rem;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+.yes{
+  background:#ff2f68;
+  color:#fff;
+}
+.no{
+  background:#fff;
+  color:#ff2f68;
+  position:relative;
+}
+
+/* ================= CONFESSION ================= */
+.confession{
+  display:none;
+  margin-top:20px;
+  background:rgba(255,255,255,0.3);
+  padding:20px;
+  border-radius:20px;
+}
+.Noman{
+  color: #ff2f66b2;
+  font-size:0.95rem;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  section{ padding:50px 5%; }
+  .box{ padding:25px 15px; }
+  .slides img{ max-height:350px; }
+}
+
+@media(max-width:480px){
+  section{ padding:40px 5%; }
+  .box{ padding:20px 10px; }
+  .slides img{ max-height:280px; }
+  .slider{ max-width:95%; }
+  h2{ font-size:1.8rem !important; }
+  .faq-item p{ font-size:0.9rem; }
+  button{ font-size:0.85rem; padding:10px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<section id="hero">
+  <canvas id="canvas"></canvas>
+</section>
+
+<!-- ================= SWEET MEMORIES ================= -->
+<section>
+  <div class="box">
+    <h2 style="font-family:Great Vibes;font-size:3rem;">Sweet Memories</h2>
+    <p>Every moment with you feels magical 💕</p>
+    <div class="slider">
+      <div class="slides">
+        <img src="./WhatsApp Image 2026-02-14 at 1.00.01 AM.jpeg" alt="Memory 1">
+        <img src="./WhatsApp Image 2026-02-14 at 1.01.38 AM.jpeg" alt="Memory 2">
+        <img src="./WhatsApp Image 2026-02-14 at 1.06.23 AM.jpeg" alt="Memory 3">
+        <img src="./WhatsApp Image 2026-02-14 at 1.00.01 AM.jpeg" alt="Memory 1">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ / FOUR TOPICS ================= -->
+<section>
+  <h2 style="font-family:Great Vibes;font-size:3rem;margin-bottom:30px;" class="faq">My Heart’s Truth 💖</h2>
+  <div class="faq">
+    <div class="faq-item"><strong>Why I Love You</strong><p class="why">Your love completes me, your smile lights my world, and your soul resonates with mine.</p></div>
+    <div class="faq-item"><strong>Why I Need You</strong><p class="why">Your support, guidance, and presence make every day meaningful and beautiful.</p></div>
+    <div class="faq-item"><strong>Why I Trust You</strong><p class="why">Your honesty, loyalty, and sincerity give me peace and confidence in us.</p></div>
+    <div class="faq-item"><strong>Why I Choose You</strong><p class="why">Because you are my heart, my home, my forever — there’s no one else for me.</p></div>
+  </div>
+</section>
+
+<!-- ================= VALENTINE ================= -->
+<section>
+  <div class="box">
+    <h2>Will you be my Valentine? 💘</h2>
+    <div class="buttons">
+      <button class="yes" id="yesBtn">YES 💖</button>
+      <button class="no" id="noBtn">NO 😜</button>
+    </div>
+    <div class="confession" id="confession">
+      <h3>My Confession 💌</h3>
+      <p class="Noman"><br>For Noman 🤍<br>
+
+Mujhe ap se pyar hai.
+
+Yeh pyar perfect nahi hai. Ismein distance hai, confusion hai, kabhi kabhi dard bhi hai. Lekin phir bhi yeh sach hai.
+<br>
+Mujhe ap ki aadat nahi… ap ki ahmiyat hai.
+Ap ki awaaz mere liye sukoon hai.
+Ap ka “I love you” mere gusse ko dissolve kar deta hai.
+
+Main ap ko possess nahi karna chahti, main ap ko samajhna chahti hoon.
+Main ap ko rokna nahi chahti, main ap ke sath chalna chahti hoon.
+
+Chahe duniya ke rules kitne bhi complicated ho jayein,
+mere dil ka ek hissa hamesha ap ka rahega.
+You are my heart, my peace, my forever 💕
+
+Thanks mere life me rehne k lie. 🌎🌝<br>
+
+— Sadia 🤍</p>
+    </div>
+  </div>
+</section>
+
+<script>
+// ================= PARTICLE HERO =================
+const canvas=document.getElementById("canvas");
+const ctx=canvas.getContext("2d");
+
+function resize(){
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+}
+resize();
+window.addEventListener("resize",resize);
+
+const COUNT = window.innerWidth<600 ? 800 : 1500;
+let particles = [];
+
+class Particle{
+  constructor(){
+    this.x=Math.random()*canvas.width;
+    this.y=Math.random()*canvas.height;
+    this.z=Math.random()*200;
+    this.tx=this.x;
+    this.ty=this.y;
+    this.tz=this.z;
+    this.size=2;
+    this.delay = Math.random()*30;
+    this.counter = 0;
+  }
+  update(){
+    if(this.counter > this.delay){
+      this.x += (this.tx - this.x)*0.05;
+      this.y += (this.ty - this.y)*0.05;
+      this.z += (this.tz - this.z)*0.05;
+    } else { this.counter++; }
+
+    let scale = 300/(300+this.z);
+    let px = canvas.width/2 + (this.x-canvas.width/2)*scale;
+    let py = canvas.height/2 + (this.y-canvas.height/2)*scale;
+
+    ctx.fillStyle = "rgba(255,255,255,1)";
+    ctx.fillRect(px, py, this.size*1.5, this.size*1.5);
+  }
+}
+
+for(let i=0;i<COUNT;i++) particles.push(new Particle());
+
+function heartTargets(){
+  let pts=[];
+  let scale = Math.min(canvas.width,canvas.height)/40;
+  for(let t=0;t<Math.PI*2;t+=0.03){
+    let x=16*Math.pow(Math.sin(t),3);
+    let y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t);
+    pts.push({x:canvas.width/2 + x*scale, y:canvas.height/2 - y*scale, z:Math.random()*80});
+  }
+  return pts;
+}
+
+function textTargets(text,fontSize,fontFamily){
+  let temp=document.createElement("canvas");
+  let c=temp.getContext("2d");
+  temp.width=canvas.width;
+  temp.height=canvas.height;
+  c.fillStyle="white";
+  c.textAlign="center";
+  c.textBaseline="middle";
+  c.font=`${fontSize}px ${fontFamily}`;
+  c.fillText(text,canvas.width/2,canvas.height/2);
+  let data=c.getImageData(0,0,temp.width,temp.height).data;
+  let pts=[];
+  let gap=window.innerWidth<600?7:6;
+  for(let y=0;y<temp.height;y+=gap){
+    for(let x=0;x<temp.width;x+=gap){
+      if(data[(y*temp.width+x)*4+3]>150){
+        pts.push({x,y,z:0});
+      }
+    }
+  }
+  return pts;
+}
+
+function morph(targets){
+  particles.forEach((p,i)=>{
+    let t = targets[i % targets.length];
+    p.tx=t.x;
+    p.ty=t.y;
+    p.tz=t.z||0;
+  });
+}
+
+function animate(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particles.forEach(p=>p.update());
+  requestAnimationFrame(animate);
+}
+animate();
+
+setTimeout(()=>{ morph(heartTargets()); },1000);
+setTimeout(()=>{ morph(textTargets("Hey Jana ❤️",window.innerWidth<600?70:120,"Great Vibes")); },2500);
+setTimeout(()=>{ morph(textTargets("Welcome to my heart ✨",window.innerWidth<600?32:60,"Poppins")); },4500);
+
+// ================= FAQ =================
+document.querySelectorAll(".faq-item").forEach(item=>{
+  item.onclick=()=> item.querySelector("p").style.display =
+    item.querySelector("p").style.display==="block"?"none":"block";
+});
+
+// ================= VALENTINE =================
+const noBtn=document.getElementById("noBtn");
+const yesBtn=document.getElementById("yesBtn");
+const confession=document.getElementById("confession");
+
+noBtn.onmouseover=()=>{ 
+  noBtn.style.transform=`translate(${Math.random()*200-100}px,${Math.random()*200-100}px)`; 
+};
+yesBtn.onclick=()=>{
+  noBtn.style.transform="translate(0,0)";
+  confession.style.display="block";
+};
+</script>
+
+</body>
+</html>
